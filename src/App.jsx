@@ -147,6 +147,7 @@ const PARSER_URL =
 
 const INITIAL_FORM_VALUES = {
   dealType: 'Продажа',
+  objectType: 'квартира',
   city: 'Харьков',
   metro: 'Нет',
   orientir: 'Нет',
