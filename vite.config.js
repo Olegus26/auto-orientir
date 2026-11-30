@@ -36,6 +36,8 @@ function serveKharkivDataPlugin() {
 }
 
 export default defineConfig({
+  // На GitHub Pages сайт живёт в подпапке /auto-orientir/, локально — в корне
+  base: process.env.GITHUB_ACTIONS ? '/auto-orientir/' : '/',
   plugins: [react(), serveKharkivDataPlugin()],
   server: {
     port: 8000,

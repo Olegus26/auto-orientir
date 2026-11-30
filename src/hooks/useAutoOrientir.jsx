@@ -48,7 +48,7 @@ export function useAutoOrientir(form) {
 
   useEffect(() => {
     let mounted = true;
-    autoOrientirEngine.init('/data').then(() => {
+    autoOrientirEngine.init(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/data`).then(() => {
       if (mounted) setEngineReady(true);
     });
     return () => {
