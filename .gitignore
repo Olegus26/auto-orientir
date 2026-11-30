@@ -1,5 +1,7 @@
 raw_data/
 node_modules/
+dist/
 .vscode/
 .idea/
 .DS_Store
+data/_osm_buildings_raw.json
